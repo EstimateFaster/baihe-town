@@ -2588,3 +2588,8 @@ input[type=range]::-webkit-slider-thumb{
 
 body.story-open{overflow:hidden}
 .dialog{pointer-events:auto}
+
+/* 触屏：拖拽区域禁用滚动手势 */
+.win-title, .dialog .win-title, .qq-titlebar,
+.rz-n, .rz-s, .rz-w, .rz-e, .rz-nw, .rz-ne, .rz-sw, .rz-se { touch-action: none; }
+.desktop-icon, .taskbar, .start-menu, .submenu, .window .win-btns, .dialog .dialog-buttons { touch-action: manipulation; }
