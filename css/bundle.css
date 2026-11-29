@@ -43,7 +43,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 }
 .launcher-bg{
   position:absolute;inset:-4%;
-  background:url("../assets/img/crt.jpg") center 46%/cover no-repeat;
+  background:url("https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/crt.jpg") center 46%/cover no-repeat;
   filter:brightness(.44) saturate(.62) contrast(1.06) blur(1.2px);
   transform:scale(1.03);
   z-index:-4;
@@ -473,7 +473,7 @@ input[type=range]::-webkit-slider-thumb{
 /* ============================== 桌面 ============================== */
 .desktop{
   position:absolute;inset:0;overflow:hidden;
-  background:#3a6ea5 url("../assets/img/wallpaper.jpg") center center/cover no-repeat;
+  background:#3a6ea5 url("https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/wallpaper.jpg") center center/cover no-repeat;
 }
 .desktop::after{
   content:"";position:absolute;inset:0;pointer-events:none;
@@ -2027,7 +2027,7 @@ input[type=range]::-webkit-slider-thumb{
   height:190px;position:relative;overflow:hidden;
   background:
     linear-gradient(180deg,rgba(60,30,90,.15),rgba(40,20,60,.55)),
-    url("../assets/img/village.jpg") center 38%/cover no-repeat;
+    url("https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg") center 38%/cover no-repeat;
   border-bottom:3px solid #fff;
   box-shadow:0 2px 10px rgba(80,50,110,.25);
 }
@@ -2575,7 +2575,7 @@ input[type=range]::-webkit-slider-thumb{
 #storyLayer .se-btn.primary{border-color:#b8ab8e;color:#f0e8d6}
 #storyLayer .se-credits{font-size:10.5px;letter-spacing:.18em;color:#6d6658;margin-top:28px;line-height:2}
 #storyLayer .ending-C{background:#0a0a0b}
-#storyLayer .ending-C .se-wall{position:absolute;inset:0;background:url('../assets/img/students.jpg') center/cover;filter:sepia(.55) contrast(1.05) brightness(.5);opacity:.5}
+#storyLayer .ending-C .se-wall{position:absolute;inset:0;background:url('https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg') center/cover;filter:sepia(.55) contrast(1.05) brightness(.5);opacity:.5}
 #storyLayer .ending-D{background:#020304}
 #storyLayer .ending-D .se-water{position:absolute;inset:0;background:radial-gradient(circle at 50% 80%,rgba(18,43,46,.9),#000 70%)}
 #storyLayer .story-ending .se-inner{position:relative;z-index:2}

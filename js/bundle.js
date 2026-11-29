@@ -413,15 +413,15 @@ const Icons = (() => {
    ============================================================ */
 const Sound = (() => {
   const FILES = {
-    startup: 'assets/audio/xp_startup.wav',
-    shutdown: 'assets/audio/xp_shutdown.wav',
-    error: 'assets/audio/xp_error.wav',
-    notify: 'assets/audio/xp_notify.wav',
-    qq: 'assets/audio/qq_msg.wav',
-    online: 'assets/audio/qq_online.wav',
-    knock: 'assets/audio/qq_knock.wav',
-    drip: 'assets/audio/water_drip.wav',
-    modem: 'assets/audio/modem.wav'
+    startup: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/xp_startup.wav',
+    shutdown: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/xp_shutdown.wav',
+    error: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/xp_error.wav',
+    notify: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/xp_notify.wav',
+    qq: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/qq_msg.wav',
+    online: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/qq_online.wav',
+    knock: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/qq_knock.wav',
+    drip: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/water_drip.wav',
+    modem: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/audio/modem.wav'
   };
   const cache = {};
   const state = {
@@ -514,7 +514,7 @@ const DATA = (() => {
     xiaoyu: {
       id: 'xiaoyu', qq: '492817305', name: '浅夏°微凉', realName: '林小雨',
       sign: '距离高考还有330天，加油！！(*^__^*)',
-      avatar: 'assets/img/avatar_xiaoyu.jpg', age: 17, sex: '女', city: '清江市 白河县',
+      avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_xiaoyu.jpg', age: 17, sex: '女', city: '清江市 白河县',
       school: '白河县第一中学 高二(2)班', blood: 'O', zodiac: '白羊座',
       group: '我的好友', online: true, level: '16', vip: false,
       intro: '喜欢周杰伦，喜欢《最小说》，喜欢校门口五毛钱一根的绿豆冰棍。'
@@ -522,7 +522,7 @@ const DATA = (() => {
     laochen: {
       id: 'laochen', qq: '108472910', name: '白河老陈', realName: '陈建国',
       sign: '文以载道，守望白河',
-      avatar: 'assets/img/avatar_laochen.jpg', age: 42, sex: '男', city: '清江市 白河县',
+      avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_laochen.jpg', age: 42, sex: '男', city: '清江市 白河县',
       school: '白河县文化馆', blood: 'A', zodiac: '金牛座',
       group: '我的好友', online: true, level: '28', vip: false,
       intro: '白河县文化馆档案员。《白河县信息港》版主。'
@@ -530,7 +530,7 @@ const DATA = (() => {
     zhoutao: {
       id: 'zhoutao', qq: '738291044', name: '葬爱灬少爷', realName: '周涛',
       sign: '包夜10块，自带泡面，网管已死有事烧纸',
-      avatar: 'assets/img/avatar_zhoutao.jpg', age: 22, sex: '男', city: '清江市 白河县',
+      avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_zhoutao.jpg', age: 22, sex: '男', city: '清江市 白河县',
       school: '极速网吧', blood: 'B', zodiac: '天蝎座',
       group: '我的好友', online: true, level: '12', vip: false,
       intro: '极速网吧夜班网管。CF、DNF、世界杯。'
@@ -538,7 +538,7 @@ const DATA = (() => {
     daliu: {
       id: 'daliu', qq: '381920471', name: '大刘不吃香菜', realName: '刘洋',
       sign: '暑假在家快发霉了，求组队刷深渊！',
-      avatar: 'assets/img/avatar_daliu.jpg', age: 20, sex: '男', city: '清江市 城关区',
+      avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_daliu.jpg', age: 20, sex: '男', city: '清江市 城关区',
       school: '清江大学 计算机学院', blood: 'AB', zodiac: '狮子座',
       group: '我的好友', online: true, level: '21', vip: true,
       intro: '大学室友。清江本地人。'
@@ -546,7 +546,7 @@ const DATA = (() => {
     azhe: {
       id: 'azhe', qq: '286451097', name: '阿哲', realName: '张哲',
       sign: '暑假打工中，勿扰。',
-      avatar: 'assets/img/avatar_azhe.jpg', age: 21, sex: '男', city: '清江市 城关区',
+      avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_azhe.jpg', age: 21, sex: '男', city: '清江市 城关区',
       school: '清江大学 机械学院', blood: 'O', zodiac: '双子座',
       group: '我的好友', online: false, level: '9', vip: false,
       intro: '同班同学。'
@@ -716,7 +716,7 @@ const DATA = (() => {
       netbar: {
         from: 'zhoutao',
         text: '哥们，我拍下来了，你看看',
-        image: 'assets/img/netbar_water.jpg',
+        image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/netbar_water.jpg',
         after: '我先下了。别回我。'
       }
     }
@@ -740,32 +740,32 @@ const DATA = (() => {
         title: '【求助】刚在旧货市场淘的索尼T70，内存卡里删不掉几张老照片，有人认识这是哪吗？',
         author: '清江小玩家', floorCount: 15,
         floors: [
-          { n: 1, name: '清江小玩家', lz: true, avatar: 'assets/img/avatar_azhe.jpg', lvl: '8', reg: '2009-03-12', posts: '146', time: '2010-07-09 23:18', content: `
+          { n: 1, name: '清江小玩家', lz: true, avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_azhe.jpg', lvl: '8', reg: '2009-03-12', posts: '146', time: '2010-07-09 23:18', content: `
             <p>昨天在清江桥头旧货市场花260块淘了台索尼T70，成色还行，就是电池有点鼓。</p>
             <p>回来把卡插读卡器里，发现里面有几张照片，删了三次，重启又回来了。格式化也不行。有懂的吗？</p>
             <p>照片看着不像本地，我怎么也想不起来是哪。有人认识吗？</p>
             <div class="tb-postimg">
-              <div class="im" data-view="assets/img/street.jpg" data-title="DSC00341.JPG">
-                <img src="assets/img/street.jpg" alt="照片1"><div class="cap">DSC00341.JPG</div>
+              <div class="im" data-view="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg" data-title="DSC00341.JPG">
+                <img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg" alt="照片1"><div class="cap">DSC00341.JPG</div>
               </div>
-              <div class="im" data-view="assets/img/town_far.jpg" data-title="DSC00342.JPG">
-                <img src="assets/img/town_far.jpg" alt="照片2"><div class="cap">DSC00342.JPG</div>
+              <div class="im" data-view="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/town_far.jpg" data-title="DSC00342.JPG">
+                <img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/town_far.jpg" alt="照片2"><div class="cap">DSC00342.JPG</div>
               </div>
             </div>
             <p><span style="color:#888">（照片右下角有橙色日期：98 7 09）</span></p>` },
           { n: 2, name: '前排出售瓜子', avatar: '', time: '2010-07-09 23:20', content: '<p>前排</p>' },
           { n: 3, name: '起名真难', avatar: '', time: '2010-07-09 23:24', content: '<p>看着像西南那边的县城，白墙青瓦的</p><p>不过这个画质……真的是T70拍的？</p>' },
           { n: 4, name: '尼康老法师', avatar: '', time: '2010-07-09 23:31', content: '<p>T70是07年的机器，700万像素，蔡司镜头。</p><p>这色彩一看就是CCD的味道，后期拉不出这个灰。楼主你赚了。</p>' },
-          { n: 5, name: '清江小玩家', lz: true, avatar: 'assets/img/avatar_azhe.jpg', time: '2010-07-09 23:36', content: '<p>回复4楼：我也不懂，就是觉得这照片看着挺舒服的。就是日期有点怪，98年？</p><p>这机器07年才出的啊。</p>' },
+          { n: 5, name: '清江小玩家', lz: true, avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_azhe.jpg', time: '2010-07-09 23:36', content: '<p>回复4楼：我也不懂，就是觉得这照片看着挺舒服的。就是日期有点怪，98年？</p><p>这机器07年才出的啊。</p>' },
           { n: 6, name: '一只小透明', avatar: '', time: '2010-07-09 23:44', content: '<p>第二张那个河湾我好像见过，像清江上游那边的水库</p><p>不过我去年去的时候全是水，没有房子啊</p>' },
-          { n: 7, name: '白河老陈', avatar: 'assets/img/avatar_laochen.jpg', time: '2010-07-09 23:58', content: '<p>这照片……是在哪儿拍的？</p><p>请楼主务必回复我。</p>', special: true },
+          { n: 7, name: '白河老陈', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_laochen.jpg', time: '2010-07-09 23:58', content: '<p>这照片……是在哪儿拍的？</p><p>请楼主务必回复我。</p>', special: true },
           { n: 8, name: '数码贩子', avatar: '', time: '2010-07-10 00:02', content: '<p>楼主捡漏了，T70现在二手也就300块，带卡带电池算不错了</p>' },
           { n: 9, name: '路过打酱油', avatar: '', time: '2010-07-10 00:09', content: '<p>十五字十五字十五字十五字十五字</p>' },
-          { n: 10, name: '清江小玩家', lz: true, avatar: 'assets/img/avatar_azhe.jpg', time: '2010-07-10 00:15', content: '<p>回复7楼：旧货市场，清江桥头，最里面那个收废品的老头那儿收的。</p><p>怎么了？您认识？</p>' },
-          { n: 11, name: '白河老陈', avatar: 'assets/img/avatar_laochen.jpg', time: '2010-07-10 00:21', content: '<p>……清江桥头。</p><p>你确定，是清江桥头？</p>', special: true },
+          { n: 10, name: '清江小玩家', lz: true, avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_azhe.jpg', time: '2010-07-10 00:15', content: '<p>回复7楼：旧货市场，清江桥头，最里面那个收废品的老头那儿收的。</p><p>怎么了？您认识？</p>' },
+          { n: 11, name: '白河老陈', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_laochen.jpg', time: '2010-07-10 00:21', content: '<p>……清江桥头。</p><p>你确定，是清江桥头？</p>', special: true },
           { n: 12, name: '夜风', avatar: '', time: '2010-07-10 00:24', content: '<p>大晚上看这个帖子有点发毛……</p><p>楼上别吓人</p>' },
-          { n: 13, name: '清江小玩家', lz: true, avatar: 'assets/img/avatar_azhe.jpg', time: '2010-07-10 00:27', content: '<p>？？？怎么了</p><p>老陈你说话说一半啊</p>' },
-          { n: 14, name: '白河老陈', avatar: 'assets/img/avatar_laochen.jpg', time: '2010-07-10 00:33', content: '<p>没什么。</p><p>你把原图发我看看。我的QQ：108472910。</p><p>还有，这两天别再去那个旧货市场了。</p>', special: true },
+          { n: 13, name: '清江小玩家', lz: true, avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_azhe.jpg', time: '2010-07-10 00:27', content: '<p>？？？怎么了</p><p>老陈你说话说一半啊</p>' },
+          { n: 14, name: '白河老陈', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_laochen.jpg', time: '2010-07-10 00:33', content: '<p>没什么。</p><p>你把原图发我看看。我的QQ：108472910。</p><p>还有，这两天别再去那个旧货市场了。</p>', special: true },
           { n: 15, name: '一只小透明', avatar: '', time: '2010-07-10 00:40', content: '<p>老陈你咋也在这</p><p>你不是只逛信息港的吗</p>' }
         ],
         sidebar: '1 / 2 / 3'
@@ -797,7 +797,7 @@ const DATA = (() => {
         title: '晒晒我家门口的晚霞，手机拍的渣画质勿喷',
         author: '江南小雨', floorCount: 4,
         floors: [
-          { n: 1, name: '江南小雨', lz: true, time: '2010-07-09 18:40', content: '<p>今天下班回家看到晚霞特别好看，用诺基亚5310拍的，凑合看。</p><div class="tb-postimg"><div class="im" data-view="assets/img/dog.jpg" data-title="晚霞.jpg"><img src="assets/img/dog.jpg" alt="晚霞"><div class="cap">晚霞.jpg</div></div></div>' },
+          { n: 1, name: '江南小雨', lz: true, time: '2010-07-09 18:40', content: '<p>今天下班回家看到晚霞特别好看，用诺基亚5310拍的，凑合看。</p><div class="tb-postimg"><div class="im" data-view="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/dog.jpg" data-title="晚霞.jpg"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/dog.jpg" alt="晚霞"><div class="cap">晚霞.jpg</div></div></div>' },
           { n: 2, name: '夜风', time: '2010-07-09 18:52', content: '<p>这狗抢镜了哈哈</p>' },
           { n: 3, name: '路过打酱油', time: '2010-07-09 19:10', content: '<p>还行，比我拍的强</p>' },
           { n: 4, name: '江南小雨', lz: true, time: '2010-07-09 19:22', content: '<p>回复2楼：它就爱凑热闹</p>' }
@@ -813,7 +813,7 @@ const DATA = (() => {
         ]
       },
       p6: { title: '求鉴定：这个是不是翻新机？快门数才800', author: '二手玩家', floorCount: 3, floors: [{ n: 1, name: '二手玩家', lz: true, time: '2010-07-10 15:50', content: '<p>淘宝买的，快门数800，外壳一点划痕没有。是不是翻新的？</p>' }, { n: 2, name: '数码贩子', time: '2010-07-10 16:02', content: '<p>十有八九。看螺丝有没有拧痕。</p>' }, { n: 3, name: '二手玩家', lz: true, time: '2010-07-10 16:22', content: '<p>螺丝有痕迹……退货运费谁出啊</p>' }] },
-      p7: { title: '【分享】用T70拍的雨后小镇，原片无修', author: '南方有雨', floorCount: 2, floors: [{ n: 1, name: '南方有雨', lz: true, time: '2010-07-10 13:40', content: '<p>下雨之后随手拍的，原片，只调了大小。</p><div class="tb-postimg"><div class="im" data-view="assets/img/corridor.jpg" data-title="雨后.jpg"><img src="assets/img/corridor.jpg" alt="雨后"><div class="cap">雨后.jpg</div></div></div>' }, { n: 2, name: '夏夜的风', time: '2010-07-10 14:10', content: '<p>这个走廊看着有点眼熟，是哪个学校？</p>' }] },
+      p7: { title: '【分享】用T70拍的雨后小镇，原片无修', author: '南方有雨', floorCount: 2, floors: [{ n: 1, name: '南方有雨', lz: true, time: '2010-07-10 13:40', content: '<p>下雨之后随手拍的，原片，只调了大小。</p><div class="tb-postimg"><div class="im" data-view="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/corridor.jpg" data-title="雨后.jpg"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/corridor.jpg" alt="雨后"><div class="cap">雨后.jpg</div></div></div>' }, { n: 2, name: '夏夜的风', time: '2010-07-10 14:10', content: '<p>这个走廊看着有点眼熟，是哪个学校？</p>' }] },
       p8: { title: '谁还有索尼记忆棒？MS卡现在还有人用吗', author: '旧时光', floorCount: 2, floors: [{ n: 1, name: '旧时光', lz: true, time: '2010-07-10 11:10', content: '<p>收拾屋子翻出来一堆MS卡，2G的4G的都有，还有人要吗？</p>' }, { n: 2, name: '清江小玩家', time: '2010-07-10 11:33', content: '<p>我要一张2G的，多少钱？</p>' }] }
     }
   };
@@ -874,7 +874,7 @@ const DATA = (() => {
           { name: '城南老王', time: '2010-07-09 21:10', content: '<p>我店里也是，今天泡的米粉都有一股味，扔了两筐。</p>' },
           { name: '过路客', time: '2010-07-09 21:33', content: '<p>我还以为是下水道反味</p>' },
           { name: '旧书虫', time: '2010-07-10 08:12', content: '<p>说起来，我小时候好像也闻到过一次这个味</p><p>那年雨下得特别大</p>' },
-          { name: '住在河边', role: '楼主', time: '2010-07-10 20:41', content: '<p>刚去河边看了一下，水是浑的，颜色发黑。</p><p>拍了两张你们看。</p><div class="bbs-postimg"><div class="im" data-view="assets/img/black_water.jpg" data-title="河边.jpg"><img src="assets/img/black_water.jpg" alt="河"><div class="cap">河边.jpg</div></div></div>' }
+          { name: '住在河边', role: '楼主', time: '2010-07-10 20:41', content: '<p>刚去河边看了一下，水是浑的，颜色发黑。</p><p>拍了两张你们看。</p><div class="bbs-postimg"><div class="im" data-view="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/black_water.jpg" data-title="河边.jpg"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/black_water.jpg" alt="河"><div class="cap">河边.jpg</div></div></div>' }
         ]
       },
       t4: {
@@ -909,7 +909,7 @@ const DATA = (() => {
         floors: [
           { name: '老李头', role: '楼主', time: '2010-07-09 16:00', content: '<p>凤凰二八大杠，骑了两年，保养得好。150块，城关镇自提。</p>' },
           { name: '过路客', time: '2010-07-09 16:40', content: '<p>有照片吗？</p>' },
-          { name: '老李头', role: '楼主', time: '2010-07-09 17:22', content: '<p>手机拍了一张。</p><div class="bbs-postimg"><div class="im" data-view="assets/img/bridge.jpg" data-title="自行车.jpg"><img src="assets/img/bridge.jpg" alt="自行车"><div class="cap">自行车.jpg</div></div></div>' }
+          { name: '老李头', role: '楼主', time: '2010-07-09 17:22', content: '<p>手机拍了一张。</p><div class="bbs-postimg"><div class="im" data-view="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg" data-title="自行车.jpg"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg" alt="自行车"><div class="cap">自行车.jpg</div></div></div>' }
         ]
       },
       t8: {
@@ -948,14 +948,14 @@ const DATA = (() => {
   /* ---------------- 白河县政府网 ---------------- */
   const gov = {
     news: [
-      { id: 'n1', title: '我县召开防汛抗旱工作会议', date: '2010-07-12', hot: true, thumb: 'assets/img/street.jpg', sum: '7月12日上午，全县防汛抗旱工作会议在县政府三楼会议室召开。县领导出席会议并讲话，要求各乡镇、各部门高度重视，确保安全度汛。' },
-      { id: 'n2', title: '白河县第一中学2010年暑期补课安排', date: '2010-07-11', thumb: 'assets/img/students.jpg', sum: '为进一步提高教学质量，经研究决定，我县各中学自7月12日起开展暑期补课。' },
-      { id: 'n3', title: '全县夏季防汛工作紧急通知', date: '2010-07-11', thumb: 'assets/img/village.jpg', sum: '据气象部门预测，未来一周我县将出现持续强降雨天气，请各单位做好防汛准备。' },
-      { id: 'n4', title: '县领导检查白河水库防汛工作', date: '2010-07-10', thumb: 'assets/img/lake.jpg', sum: '7月10日，县领导一行到白河水库检查防汛物资储备和大坝安全情况。' },
-      { id: 'n5', title: '白河县化肥厂开展安全生产月活动', date: '2010-07-09', thumb: 'assets/img/gate.jpg', sum: '近日，白河县化肥厂组织开展安全生产月系列活动，进一步提高职工安全意识。' },
-      { id: 'n6', title: '城关镇开展环境卫生集中整治', date: '2010-07-08', thumb: 'assets/img/street.jpg', sum: '城关镇组织干部职工对老街、河堤等重点区域开展环境卫生集中整治。' },
-      { id: 'n7', title: '我县举行2010年高考表彰大会', date: '2010-07-06', thumb: 'assets/img/students.jpg', sum: '7月6日，我县2010年高考表彰大会在白河一中举行。' },
-      { id: 'n8', title: '关于做好暑期学生防溺水工作的通知', date: '2010-07-05', thumb: 'assets/img/bridge.jpg', sum: '暑期是学生溺水事故高发期，请各学校、各家长切实加强安全教育。' }
+      { id: 'n1', title: '我县召开防汛抗旱工作会议', date: '2010-07-12', hot: true, thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', sum: '7月12日上午，全县防汛抗旱工作会议在县政府三楼会议室召开。县领导出席会议并讲话，要求各乡镇、各部门高度重视，确保安全度汛。' },
+      { id: 'n2', title: '白河县第一中学2010年暑期补课安排', date: '2010-07-11', thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg', sum: '为进一步提高教学质量，经研究决定，我县各中学自7月12日起开展暑期补课。' },
+      { id: 'n3', title: '全县夏季防汛工作紧急通知', date: '2010-07-11', thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', sum: '据气象部门预测，未来一周我县将出现持续强降雨天气，请各单位做好防汛准备。' },
+      { id: 'n4', title: '县领导检查白河水库防汛工作', date: '2010-07-10', thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/lake.jpg', sum: '7月10日，县领导一行到白河水库检查防汛物资储备和大坝安全情况。' },
+      { id: 'n5', title: '白河县化肥厂开展安全生产月活动', date: '2010-07-09', thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/gate.jpg', sum: '近日，白河县化肥厂组织开展安全生产月系列活动，进一步提高职工安全意识。' },
+      { id: 'n6', title: '城关镇开展环境卫生集中整治', date: '2010-07-08', thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', sum: '城关镇组织干部职工对老街、河堤等重点区域开展环境卫生集中整治。' },
+      { id: 'n7', title: '我县举行2010年高考表彰大会', date: '2010-07-06', thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg', sum: '7月6日，我县2010年高考表彰大会在白河一中举行。' },
+      { id: 'n8', title: '关于做好暑期学生防溺水工作的通知', date: '2010-07-05', thumb: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg', sum: '暑期是学生溺水事故高发期，请各学校、各家长切实加强安全教育。' }
     ],
     notices: [
       { t: '城关镇部分区域停水通知', d: '2010-07-09' },
@@ -978,7 +978,7 @@ const DATA = (() => {
           <p>7月12日上午，全县防汛抗旱工作会议在县政府三楼会议室召开。县防汛抗旱指挥部成员单位负责人、各乡镇分管领导参加会议。</p>
           <p>会议指出，当前我县已进入主汛期，防汛形势十分严峻。各单位要坚决克服麻痹思想和侥幸心理，严格落实24小时值班制度，确保信息畅通。</p>
           <p>会议强调，要对白河水库、城关镇低洼地段、山洪灾害易发区等重点区域开展全面排查，及时消除隐患。要加强防汛物资储备和应急队伍演练，确保关键时刻拉得出、用得上。</p>
-          <div class="ph"><img src="assets/img/street.jpg" alt="会议"><div class="cap">会议现场（资料图）</div></div>
+          <div class="ph"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg" alt="会议"><div class="cap">会议现场（资料图）</div></div>
           <p>会议要求，各乡镇、各部门要密切配合，形成合力，全力保障人民群众生命财产安全。</p>
           <div class="gov-anomaly">注：配图中会议室墙上悬挂的挂历显示为“一九九八年七月”，与会人员所着衬衫为九十年代常见的“的确良”面料。</div>`
       },
@@ -990,7 +990,7 @@ const DATA = (() => {
           <p>补课时间：7月12日至7月25日。高二年级每日上午8:00至11:30，下午14:30至17:00。</p>
           <p>各校要做好防暑降温工作，确保师生安全。补课期间不得收取任何费用。</p>
           <p>白河县第一中学：高二（2）班教室位于教学楼二楼西侧，班主任：陈老师。</p>
-          <div class="ph"><img src="assets/img/students.jpg" alt="补课"><div class="cap">白河一中教学楼（资料图）</div></div>
+          <div class="ph"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg" alt="补课"><div class="cap">白河一中教学楼（资料图）</div></div>
           <p style="color:#888;font-size:11px">（本页面配图拍摄于1998年7月，据档案记载。）</p>`
       },
       n3: {
@@ -1001,12 +1001,12 @@ const DATA = (() => {
       n4: {
         title: '县领导检查白河水库防汛工作',
         date: '2010-07-10 17:05', src: '县水利局', views: '187',
-        body: `<p>7月10日，县领导一行到白河水库检查防汛工作，实地察看大坝、溢洪道和防汛物资储备情况。</p><p>检查组要求，水库管理单位要严格落实24小时值班制度，密切关注雨情水情，科学调度，确保大坝安全。</p><div class="ph"><img src="assets/img/lake.jpg" alt="水库"><div class="cap">白河水库（资料图）</div></div>`
+        body: `<p>7月10日，县领导一行到白河水库检查防汛工作，实地察看大坝、溢洪道和防汛物资储备情况。</p><p>检查组要求，水库管理单位要严格落实24小时值班制度，密切关注雨情水情，科学调度，确保大坝安全。</p><div class="ph"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/lake.jpg" alt="水库"><div class="cap">白河水库（资料图）</div></div>`
       },
       n5: {
         title: '白河县化肥厂开展安全生产月活动',
         date: '2010-07-09 09:30', src: '县安监局', views: '143',
-        body: `<p>近日，白河县化肥厂组织开展安全生产月系列活动，通过安全知识竞赛、应急演练等形式，进一步提高职工安全意识和应急处置能力。</p><p>厂长在活动中强调，安全生产责任重于泰山，要时刻绷紧安全这根弦。</p><div class="ph"><img src="assets/img/gate.jpg" alt="化肥厂"><div class="cap">白河县化肥厂（资料图）</div></div>`
+        body: `<p>近日，白河县化肥厂组织开展安全生产月系列活动，通过安全知识竞赛、应急演练等形式，进一步提高职工安全意识和应急处置能力。</p><p>厂长在活动中强调，安全生产责任重于泰山，要时刻绷紧安全这根弦。</p><div class="ph"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/gate.jpg" alt="化肥厂"><div class="cap">白河县化肥厂（资料图）</div></div>`
       },
       n6: {
         title: '城关镇开展环境卫生集中整治',
@@ -1030,10 +1030,10 @@ const DATA = (() => {
   /* ---------------- QQ空间 ---------------- */
   const qzone = {
     xiaoyu: {
-      name: '浅夏°微凉', avatar: 'assets/img/avatar_xiaoyu.jpg',
+      name: '浅夏°微凉', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_xiaoyu.jpg',
       sign: '如果有一天我不在了，会不会有人记得我呀。',
       meta: '女 · 17岁 · 白羊座 · 白河县', school: '白河县第一中学', visited: '1,204',
-      banner: 'assets/img/village.jpg',
+      banner: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg',
       logs: [
         { id: 'l1', title: '高三倒计时开始啦！', date: '2010-07-10 21:12', cat: '心情', views: 23, comments: 4,
           text: `<p>今天补课第一天，物理老师一上来就发了一张卷子，我整个人都傻了。</p>
@@ -1067,18 +1067,18 @@ const DATA = (() => {
           <p class="sig">—— 小雨</p>` }
       ],
       albums: [
-        { name: '2010 夏天', count: 6, cover: 'assets/img/students.jpg', photos: [
-          { src: 'assets/img/students.jpg', cap: '教室门口，和同桌', date: '2010-07-09' },
-          { src: 'assets/img/street.jpg', cap: '学校门口那条街', date: '2010-07-08' },
-          { src: 'assets/img/corridor.jpg', cap: '教学楼走廊，放学以后', date: '2010-07-07' },
-          { src: 'assets/img/bridge.jpg', cap: '老街的桥，小时候常来', date: '2010-06-28' },
-          { src: 'assets/img/village.jpg', cap: '山那边，外婆家', date: '2010-06-20' },
-          { src: 'assets/img/dog.jpg', cap: '邻居家的狗，叫豆豆', date: '2010-06-12' }
+        { name: '2010 夏天', count: 6, cover: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg', photos: [
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg', cap: '教室门口，和同桌', date: '2010-07-09' },
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', cap: '学校门口那条街', date: '2010-07-08' },
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/corridor.jpg', cap: '教学楼走廊，放学以后', date: '2010-07-07' },
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg', cap: '老街的桥，小时候常来', date: '2010-06-28' },
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', cap: '山那边，外婆家', date: '2010-06-20' },
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/dog.jpg', cap: '邻居家的狗，叫豆豆', date: '2010-06-12' }
         ]},
-        { name: '小时候', count: 3, cover: 'assets/img/village.jpg', photos: [
-          { src: 'assets/img/village.jpg', cap: '外婆家的屋顶', date: '1998-05-02' },
-          { src: 'assets/img/bridge.jpg', cap: '和爸爸在桥上', date: '1998-06-11' },
-          { src: 'assets/img/corridor.jpg', cap: '一中教学楼', date: '1998-06-30' }
+        { name: '小时候', count: 3, cover: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', photos: [
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', cap: '外婆家的屋顶', date: '1998-05-02' },
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg', cap: '和爸爸在桥上', date: '1998-06-11' },
+          { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/corridor.jpg', cap: '一中教学楼', date: '1998-06-30' }
         ]}
       ],
       messages: [
@@ -1086,7 +1086,7 @@ const DATA = (() => {
         { name: '班长李娜', avatar: '', date: '2010-07-10 21:45', text: '你空间这首歌好好听，叫啥名字？' },
         { name: '同桌小敏', avatar: '', date: '2010-07-11 20:55', text: '泰坦尼克号哭死我了，明天还去不去租？' },
         { name: '一中-张伟', avatar: '', date: '2010-07-12 19:02', text: '老陈在论坛找你呢，说你最近别老往河边跑。' },
-        { name: '白河老陈', avatar: 'assets/img/avatar_laochen.jpg', date: '2010-07-13 23:50', text: '小雨，明天来文化馆一趟。有些东西，该让你知道了。' },
+        { name: '白河老陈', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_laochen.jpg', date: '2010-07-13 23:50', text: '小雨，明天来文化馆一趟。有些东西，该让你知道了。' },
         { name: '班长李娜', avatar: '', date: '2010-07-14 00:02', text: '你空间怎么突然多了这么多1998年的照片？' },
         { name: '同桌小敏', avatar: '', date: '2010-07-14 00:10', text: '小雨，你还好吗？我怎么打你电话打不通。' },
         { name: '一中-张伟', avatar: '', date: '2010-07-14 00:12', text: '……' }
@@ -1095,10 +1095,10 @@ const DATA = (() => {
       songs: ['稻香 - 周杰伦', '说好的幸福呢 - 周杰伦', '天空之城 - 久石让']
     },
     laochen: {
-      name: '白河老陈', avatar: 'assets/img/avatar_laochen.jpg',
+      name: '白河老陈', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_laochen.jpg',
       sign: '文以载道，守望白河。',
       meta: '男 · 42岁 · 金牛座 · 白河县', school: '白河县文化馆', visited: '386',
-      banner: 'assets/img/gate.jpg',
+      banner: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/gate.jpg',
       logs: [
         { id: 'c1', title: '《白河县志》校注札记（三）', date: '2010-07-08 22:10', cat: '工作', views: 12, comments: 0,
           text: `<p>今日校至卷七《水祀》，多处字迹漫漶，疑为后人剜改。</p><p>“十二年一轮”一句，墨色与前后文不同，当是民国补抄。然所记之事，与县中故老口述相合。</p><p>有些事，修志的人不能写，也不敢写。</p>` },
@@ -1185,16 +1185,16 @@ const DATA = (() => {
     },
     hot: ['西班牙夺得南非世界杯冠军', '广州亚运会倒计时120天', '郭敬明《小时代2.0》发售', '富士康事件最新进展', '微软停止对XP SP2技术支持', '清江市持续高温', '白河水库水位超警戒', '高考录取分数线公布'],
     images: [
-      { src: 'assets/img/street.jpg', cap: '县城老街 2009' },
-      { src: 'assets/img/town_far.jpg', cap: '库区远景' },
-      { src: 'assets/img/village.jpg', cap: '山村' },
-      { src: 'assets/img/bridge.jpg', cap: '老石桥' },
-      { src: 'assets/img/lake.jpg', cap: '白河水库' },
-      { src: 'assets/img/corridor.jpg', cap: '学校走廊' },
-      { src: 'assets/img/students.jpg', cap: '学生' },
-      { src: 'assets/img/gate.jpg', cap: '校门' },
-      { src: 'assets/img/dog.jpg', cap: '狗' },
-      { src: 'assets/img/black_water.jpg', cap: '黑水' }
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', cap: '县城老街 2009' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/town_far.jpg', cap: '库区远景' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', cap: '山村' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg', cap: '老石桥' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/lake.jpg', cap: '白河水库' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/corridor.jpg', cap: '学校走廊' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg', cap: '学生' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/gate.jpg', cap: '校门' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/dog.jpg', cap: '狗' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/black_water.jpg', cap: '黑水' }
     ]
   };
 
@@ -1611,10 +1611,10 @@ const Core = (() => {
    ============================================================ */
 const AI = (() => {
   const gallery = [
-    { id: 'g-street', src: 'assets/img/street.jpg', tags: ['县城', '街道', '阴天'], license: 'Pexels / Wikimedia 待核' },
-    { id: 'g-village', src: 'assets/img/village.jpg', tags: ['山村', '老屋'], license: 'Pexels' },
-    { id: 'g-lake', src: 'assets/img/lake.jpg', tags: ['水库', '水面'], license: 'Pexels' },
-    { id: 'g-corridor', src: 'assets/img/corridor.jpg', tags: ['走廊', '学校'], license: 'Pexels' }
+    { id: 'g-street', src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', tags: ['县城', '街道', '阴天'], license: 'Pexels / Wikimedia 待核' },
+    { id: 'g-village', src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', tags: ['山村', '老屋'], license: 'Pexels' },
+    { id: 'g-lake', src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/lake.jpg', tags: ['水库', '水面'], license: 'Pexels' },
+    { id: 'g-corridor', src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/corridor.jpg', tags: ['走廊', '学校'], license: 'Pexels' }
   ];
   let mode = 'ok';
   let calls = 0;
@@ -1895,17 +1895,17 @@ const FS = (() => {
     }));
     addChild('my-pics', mk({
       id: 'pic1', name: '照片 001.jpg', type: 'file', ext: 'jpg', size: 486 * 1024,
-      image: 'assets/img/street.jpg', mtime: '2010-06-24 16:40', ctime: '2010-06-24 16:40',
+      image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', mtime: '2010-06-24 16:40', ctime: '2010-06-24 16:40',
       exif: { '拍摄日期': '2010-06-24 16:38', '相机型号': 'Canon DIGITAL IXUS 80 IS', '尺寸': '1024 × 768', '曝光时间': '1/500 秒', '光圈': 'F/2.8', 'ISO': '80' }
     }));
     addChild('my-pics', mk({
       id: 'pic2', name: '照片 002.jpg', type: 'file', ext: 'jpg', size: 512 * 1024,
-      image: 'assets/img/village.jpg', mtime: '2010-06-24 16:52', ctime: '2010-06-24 16:52',
+      image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', mtime: '2010-06-24 16:52', ctime: '2010-06-24 16:52',
       exif: { '拍摄日期': '2010-06-24 16:50', '相机型号': 'Canon DIGITAL IXUS 80 IS', '尺寸': '1024 × 768', '曝光时间': '1/400 秒', '光圈': 'F/3.2', 'ISO': '80' }
     }));
     addChild('my-pics', mk({
       id: 'pic3', name: '截图.png', type: 'file', ext: 'jpg', size: 188 * 1024,
-      image: 'assets/img/dog.jpg', mtime: '2010-07-02 22:11', ctime: '2010-07-02 22:11'
+      image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/dog.jpg', mtime: '2010-07-02 22:11', ctime: '2010-07-02 22:11'
     }));
     addChild('my-music', mk({ id: 'music1', name: '稻香.mp3', type: 'file', ext: 'mp3', size: 3.8 * 1024 * 1024, mtime: '2010-05-18 19:22' }));
     addChild('my-music', mk({ id: 'music2', name: '天空之城.mp3', type: 'file', ext: 'mp3', size: 4.2 * 1024 * 1024, mtime: '2010-05-18 19:25' }));
@@ -1968,14 +1968,14 @@ const FS = (() => {
   }
   function addNetbarPhoto() {
     return deliverFile('机箱渗水.jpg', {
-      ext: 'jpg', size: 286 * 1024, image: 'assets/img/netbar_water.jpg',
+      ext: 'jpg', size: 286 * 1024, image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/netbar_water.jpg',
       origin: 'zhoutao', originId: 'zhoutao', tags: ['yinwu', 'evidence', 'E-05b'], assetId: 'img-netbar',
       ctime: '2010-07-14 23:10', mtime: '2010-07-14 23:10'
     });
   }
   function addSelfie() {
     return deliverFile('IMG_0412.JPG', {
-      ext: 'jpg', size: 312 * 1024, image: 'assets/img/IMG_0412.JPG',
+      ext: 'jpg', size: 312 * 1024, image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/IMG_0412.JPG',
       origin: 'xiaoyu', originId: 'xiaoyu', tags: ['yinwu', 'evidence', 'E-03'], assetId: 'img-selfie-0412',
       ctime: '2010-07-10 22:41', mtime: '2010-07-10 22:41',
       exif: {
@@ -2849,7 +2849,7 @@ const Desktop = (() => {
     const name = (window.Shell && Shell.playerName) || 'Administrator';
     startMenuEl.innerHTML = `
       <div class="sm-head">
-        <div class="sm-avatar" style="background-image:url('assets/img/avatar_player.svg')"></div>
+        <div class="sm-avatar" style="background-image:url('https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_player.svg')"></div>
         <div class="sm-user">${name}<small>Administrator</small></div>
       </div>
       <div class="sm-body">
@@ -3134,7 +3134,7 @@ const Desktop = (() => {
       title: '显示 属性', icon: 'monitor', width: 430,
       html: `<div class="xp-tabs"><div class="xp-tab on">主题</div><div class="xp-tab">桌面</div><div class="xp-tab">屏幕保护程序</div><div class="xp-tab">外观</div><div class="xp-tab">设置</div></div>
       <div style="padding:14px 6px 6px">
-        <div style="border:1px solid #7f9db9;height:110px;background:#3a6ea5 url('assets/img/wallpaper.jpg') center/cover;margin-bottom:10px"></div>
+        <div style="border:1px solid #7f9db9;height:110px;background:#3a6ea5 url('https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/wallpaper.jpg') center/cover;margin-bottom:10px"></div>
         <div class="xp-field-row"><label>屏幕分辨率</label><span class="val">1024 × 768 像素</span></div>
         <div class="xp-field-row"><label>颜色质量</label><span class="val">最高（32 位）</span></div>
         <div class="xp-field-row"><label>显示模式</label><span class="val">可在 游戏设置 中切换 4:3 / 宽屏</span></div>
@@ -3613,7 +3613,7 @@ const Shell = (() => {
       $('#welcome').classList.remove('hidden');
       $('#welcomeName').textContent = playerName;
       const av = $('#welcomeAvatar');
-      av.style.backgroundImage = "url('assets/img/avatar_player.svg')";
+      av.style.backgroundImage = "url('https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_player.svg')";
       av.innerHTML = '';
       setTimeout(() => {
         $('#welcome').classList.add('hidden');
@@ -3865,10 +3865,10 @@ const QQ = (() => {
     groupMsgs = [
       { from: 'sys', text: '群公告：暑期补课期间，晚上十点后禁止在群里发语音。', time: '2010-07-10 20:02' },
       { from: 'zhangwei', name: '一中-张伟', avatar: '', text: '有人明天去学校吗，物理卷子我还没写完', time: '2010-07-10 20:41' },
-      { from: 'xmin', name: '同桌小敏', avatar: 'assets/img/avatar_group.jpg', text: '我抄完了，明天给你看', time: '2010-07-10 20:43' },
-      { from: 'xiaoyu', name: '浅夏°微凉', avatar: 'assets/img/avatar_xiaoyu.jpg', text: '你们谁看见我那个蓝色笔袋了[委屈]', time: '2010-07-10 20:45' },
+      { from: 'xmin', name: '同桌小敏', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_group.jpg', text: '我抄完了，明天给你看', time: '2010-07-10 20:43' },
+      { from: 'xiaoyu', name: '浅夏°微凉', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_xiaoyu.jpg', text: '你们谁看见我那个蓝色笔袋了[委屈]', time: '2010-07-10 20:45' },
       { from: 'zhangwei', name: '一中-张伟', avatar: '', text: '在你桌肚里吧', time: '2010-07-10 20:46' },
-      { from: 'xiaoyu', name: '浅夏°微凉', avatar: 'assets/img/avatar_xiaoyu.jpg', text: '找到了！谢谢[呲牙]', time: '2010-07-10 20:48' }
+      { from: 'xiaoyu', name: '浅夏°微凉', avatar: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_xiaoyu.jpg', text: '找到了！谢谢[呲牙]', time: '2010-07-10 20:48' }
     ];
   }
   let groupMsgs = [];
@@ -3893,7 +3893,7 @@ const QQ = (() => {
           <button class="qq-tbtn close" data-act="close" title="关闭">✕</button>
         </div>
         <div class="qq-head">
-          <div class="qq-avatar"><img src="assets/img/avatar_player.svg" alt=""></div>
+          <div class="qq-avatar"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_player.svg" alt=""></div>
           <div class="qq-head-info">
             <div class="qq-nick" id="qqMyName">${esc(Shell.playerName)}</div>
             <div class="qq-sign">这个夏天，好像有点长。<br>清江大学 · 暑假中</div>
@@ -4035,7 +4035,7 @@ const QQ = (() => {
     if (activeTab === 'groups') {
       html += `<div class="qq-group"><span class="arrow">▼</span><span class="gname">我的群</span><span class="gcount">(1)</span><span class="gline"></span></div>
         <div class="qq-friend" data-gid="g1">
-          <div class="fa"><img src="assets/img/avatar_group.jpg"></div>
+          <div class="fa"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_group.jpg"></div>
           <div class="fi"><div class="fn">白河一中高二(2)班</div><div class="fs">36人 · 暑期补课中</div></div>
         </div>`;
     } else if (activeTab === 'recent') {
@@ -4225,7 +4225,7 @@ const QQ = (() => {
       }
       const isMe = m.from === 'me';
       const person = isMe ? null : friends[id].person;
-      const avatar = isMe ? 'assets/img/avatar_player.svg' : person.avatar;
+      const avatar = isMe ? 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_player.svg' : person.avatar;
       const name = isMe ? Shell.playerName : (m.name || person.name);
       const compact = prev && prev.from === m.from && !m.file && !m.image;
       html += `<div class="qm ${compact ? 'compact' : ''}">
@@ -4371,7 +4371,7 @@ const QQ = (() => {
           if (!friends.zhoutao) return;
           pushMsg('zhoutao', { from: 'them', text: '哥们，我拍下来了，你看看', time: now() });
           setTimeout(() => {
-            pushMsg('zhoutao', { from: 'them', image: 'assets/img/netbar_water.jpg', imageName: '机箱.jpg', time: now() });
+            pushMsg('zhoutao', { from: 'them', image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/netbar_water.jpg', imageName: '机箱.jpg', time: now() });
             pushMsg('zhoutao', { from: 'them', text: '我先下了。别回我。', time: now() });
             if (friends.zhoutao) friends.zhoutao.online = false;
             renderPanel();
@@ -4489,10 +4489,10 @@ const QQ = (() => {
 
   function openImagePicker(id) {
     const imgs = [
-      { src: 'assets/img/street.jpg', name: '老街.jpg' },
-      { src: 'assets/img/bridge.jpg', name: '桥.jpg' },
-      { src: 'assets/img/village.jpg', name: '山.jpg' },
-      { src: 'assets/img/dog.jpg', name: '狗.jpg' }
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', name: '老街.jpg' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg', name: '桥.jpg' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/village.jpg', name: '山.jpg' },
+      { src: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/dog.jpg', name: '狗.jpg' }
     ];
     WM.dialog({
       title: '发送图片', icon: 'image', width: 440,
@@ -4786,7 +4786,7 @@ const QQ = (() => {
         const box = w.el.querySelector('#qqGroupMsgs');
         box.innerHTML = groupMsgs.map(m => {
           if (m.from === 'sys') return `<div class="qm-sys">${esc(m.text)}</div>`;
-          return `<div class="qm"><div class="qm-av"><img src="${m.avatar || 'assets/img/avatar_group.jpg'}" alt=""></div>
+          return `<div class="qm"><div class="qm-av"><img src="${m.avatar || 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/avatar_group.jpg'}" alt=""></div>
             <div class="qm-main"><div class="qm-head"><span class="qm-name">${esc(m.name)}</span><span class="qm-time">${m.time}</span></div>
             <div class="qm-text">${linkify(m.text)}</div></div></div>`;
         }).join('');
@@ -4864,7 +4864,7 @@ const QQ = (() => {
       if (!friends.zhoutao) return;
       pushMsg('zhoutao', { from: 'them', text: '哥们，我拍下来了，你看看', time: now() });
       setTimeout(() => {
-        pushMsg('zhoutao', { from: 'them', image: 'assets/img/netbar_water.jpg', imageName: '机箱.jpg', time: now() });
+        pushMsg('zhoutao', { from: 'them', image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/netbar_water.jpg', imageName: '机箱.jpg', time: now() });
         pushMsg('zhoutao', { from: 'them', text: '我先下了。别回我。', time: now() });
         if (friends.zhoutao) friends.zhoutao.online = false;
         renderPanel();
@@ -5510,7 +5510,7 @@ const Sites = (() => {
     const entries = {
       '108472': {
         title: '白河县（已撤销行政区）',
-        pic: 'assets/img/street.jpg',
+        pic: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg',
         picCap: '原白河县城关镇老街（资料照片）',
         intro: '白河县，原清江市下辖县，位于清江市西南部山区。1998年7月因特大洪涝灾害，全县受灾严重，同年11月经批准撤销白河县建制，原辖区并入清江市。现原址为白河水库及无人生态保护区。',
         info: [['行政区划代码', '341024（已停用）'], ['撤销时间', '1998年11月6日'], ['原驻地', '城关镇'], ['面积', '1,286 平方公里'], ['人口', '12.8 万（1997年）'], ['现址', '白河水库']],
@@ -5524,7 +5524,7 @@ const Sites = (() => {
       },
       '108473': {
         title: '白河水库',
-        pic: 'assets/img/lake.jpg',
+        pic: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/lake.jpg',
         picCap: '白河水库库区（资料照片）',
         intro: '白河水库位于清江市西南部，1999年动工，2001年蓄水。水库总库容2.8亿立方米，以灌溉、防洪为主。水库淹没区为原白河县城关镇旧址。',
         info: [['所在地区', '清江市'], ['建成时间', '2001年'], ['总库容', '2.8 亿立方米'], ['正常蓄水位', '328.5 米'], ['淹没区', '原白河县城关镇'], ['管理单位', '白河水库管理处']],
@@ -5537,7 +5537,7 @@ const Sites = (() => {
       },
       '1024': {
         title: '清江市',
-        pic: 'assets/img/bridge.jpg',
+        pic: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/bridge.jpg',
         picCap: '清江市老城区（资料照片）',
         intro: '清江市，清江省省会，位于省境中部。全市辖3区2县，常住人口386万。2010年7月，清江市气温持续偏高。',
         info: [['行政区划', '城关区、江北区、江南区、清江县、石桥县'], ['面积', '1.2 万平方公里'], ['人口', '386 万'], ['市花', '桂花'], ['市委书记', '（略）'], ['市长', '（略）']],
@@ -5550,7 +5550,7 @@ const Sites = (() => {
       },
       '2077': {
         title: '索尼DSC-T70',
-        pic: 'assets/img/crt.jpg',
+        pic: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/crt.jpg',
         picCap: '索尼T70（资料照片）',
         intro: '索尼DSC-T70是索尼公司于2007年8月发布的卡片数码相机，有效像素808万，采用卡尔·蔡司3倍光学变焦镜头，2.7英寸触摸屏。',
         info: [['发布年份', '2007年'], ['有效像素', '808 万'], ['传感器', '1/2.5 英寸 CCD'], ['镜头', '卡尔·蔡司 Vario-Tessar'], ['屏幕', '2.7 英寸触摸屏'], ['存储卡', 'Memory Stick Duo / PRO Duo']],
@@ -5782,7 +5782,7 @@ const Sites = (() => {
             <div class="gov-notice"><span class="tag">公告</span><div class="roll"><span>关于白河水库泄洪的公告：7月15日22:00起开闸泄洪，请下游群众远离河道，注意安全。</span></div></div>
             <div class="gov-headline">
               <div class="hl">
-                <div class="pic"><img src="assets/img/street.jpg" alt=""><div class="cap">会议现场（资料图）</div></div>
+                <div class="pic"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg" alt=""><div class="cap">会议现场（资料图）</div></div>
                 <div>
                   <h2>${a('http://www.baihe-gov.cn/news/n1', '我县召开防汛抗旱工作会议')}</h2>
                   <div class="sum">7月12日上午，全县防汛抗旱工作会议在县政府三楼会议室召开。县领导出席会议并讲话，要求各乡镇、各部门高度重视，确保安全度汛。</div>
@@ -5793,8 +5793,8 @@ const Sites = (() => {
             <div class="gov-box"><div class="bh"><h3>白河新闻</h3><span class="more">${a('http://www.baihe-gov.cn/news/n1', '更多')}</span></div><div class="gov-newslist">${news}</div></div>
             <div class="gov-box"><div class="bh"><h3>图片新闻</h3><span class="more">更多</span></div>
               <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px">
-                <div><img src="assets/img/lake.jpg" style="width:100%;height:88px;object-fit:cover;border:1px solid #ddd"><div style="font-size:10px;text-align:center;color:#666;padding-top:2px">白河水库</div></div>
-                <div><img src="assets/img/students.jpg" style="width:100%;height:88px;object-fit:cover;border:1px solid #ddd"><div style="font-size:10px;text-align:center;color:#666;padding-top:2px">白河一中</div></div>
+                <div><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/lake.jpg" style="width:100%;height:88px;object-fit:cover;border:1px solid #ddd"><div style="font-size:10px;text-align:center;color:#666;padding-top:2px">白河水库</div></div>
+                <div><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/students.jpg" style="width:100%;height:88px;object-fit:cover;border:1px solid #ddd"><div style="font-size:10px;text-align:center;color:#666;padding-top:2px">白河一中</div></div>
               </div>
             </div>
           </div>
@@ -5860,7 +5860,7 @@ const Sites = (() => {
           <div>
             <div class="gov-box"><div class="bh"><h3>相关新闻</h3></div><div class="bd"><ul>${related}</ul></div></div>
             <div class="gov-box"><div class="bh"><h3>图片新闻</h3></div>
-              <div style="padding:7px"><img src="assets/img/lake.jpg" style="width:100%;height:100px;object-fit:cover;border:1px solid #ddd"><div style="font-size:10px;color:#666;text-align:center;padding-top:3px">白河水库</div></div>
+              <div style="padding:7px"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/lake.jpg" style="width:100%;height:100px;object-fit:cover;border:1px solid #ddd"><div style="font-size:10px;color:#666;text-align:center;padding-top:3px">白河水库</div></div>
             </div>
           </div>
         </div>
@@ -5883,7 +5883,7 @@ const Sites = (() => {
               <p>${esc(DATA.gov.intro)}</p>
               <p>白河县历史悠久，自明代建县，至今已有六百余年。境内山川秀美，民风淳朴。白河穿城而过，两岸商铺林立，老街的青石板路见证了县城的繁华。</p>
               <p>近年来，白河县大力推进基础设施建设，先后完成了人民路改造、白河大桥加固、县城供水管网改造等工程。教育、文化、卫生等社会事业协调发展。</p>
-              <div class="ph"><img src="assets/img/street.jpg" alt="白河县城"><div class="cap">白河县城关镇老街（资料照片）</div></div>
+              <div class="ph"><img src="https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg" alt="白河县城"><div class="cap">白河县城关镇老街（资料照片）</div></div>
               <p>白河县先后荣获“全省双拥模范县”“市级文明县城”等称号。2010年，全县上下正以饱满的热情，迎接更加美好的明天。</p>
               <div class="gov-anomaly">注：本页“更新时间”为 2010-06-30，但配图车牌、店招均为九十年代样式，且图片 EXIF 显示拍摄于 1998 年 7 月。</div>
             </div>
@@ -7408,7 +7408,7 @@ const Explorer = (() => {
     const ext = (n.name.split('.').pop() || '').toLowerCase();
     if (n.image || ['jpg', 'jpeg', 'png', 'gif', 'bmp'].includes(ext)) {
       const siblings = FS.children(currentId).filter(x => x.image).map(x => x.image);
-      Apps.viewImage(n.image || 'assets/img/street.jpg', n.name, siblings, n.exif);
+      Apps.viewImage(n.image || 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/street.jpg', n.name, siblings, n.exif);
     } else if (ext === 'rar' || ext === 'zip') {
       Apps.rar(n.id);
     } else if (['exe'].includes(ext)) {
@@ -8105,7 +8105,7 @@ const Tools = (() => {
             es.forEach(en => {
               if (!FS.find(folder.id, en.name)) {
                 if (en.name.endsWith('.jpg')) {
-                  FS.add(folder.id, { name: en.name, type: 'file', ext: 'jpg', size: en.size, image: en.name.includes('证书') ? 'assets/img/gate.jpg' : 'assets/img/town_far.jpg', mtime: '2010-07-10 22:41' });
+                  FS.add(folder.id, { name: en.name, type: 'file', ext: 'jpg', size: en.size, image: en.name.includes('证书') ? 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/gate.jpg' : 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/town_far.jpg', mtime: '2010-07-10 22:41' });
                 } else {
                   FS.add(folder.id, { name: en.name, type: 'file', ext: 'txt', size: en.size, content: '白河县晚报 2010年7月10日\n\n本报讯 近日，我县各界群众以多种形式迎接水患十二周年纪念日。\n\n（以下内容模糊不清）\n\n……白河县荣誉市民证书……\n兹授予 同志“白河县荣誉市民”称号，以表彰其对我县文化建设作出的贡献。\n\n白河县人民政府\n2010年7月10日', mtime: '2010-07-10 22:41' });
                 }
@@ -8143,7 +8143,7 @@ const Tools = (() => {
       });
     } else if (a === 'view') {
       if (!e) { UI.toast('请先选择一个文件', 'warn'); return; }
-      if (e.name.endsWith('.jpg')) Apps.viewImage('assets/img/gate.jpg', e.name, ['assets/img/gate.jpg']);
+      if (e.name.endsWith('.jpg')) Apps.viewImage('https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/gate.jpg', e.name, ['https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/gate.jpg']);
       else Apps.notepad();
     } else if (a === 'add') {
       WM.alert({ title: '添加', icon: 'add', html: '本原型不支持向压缩包添加文件。<br><br><span style="color:#777">只模拟查看与解压。</span>' });
@@ -8498,7 +8498,7 @@ const FX = (() => {
   function fileAppear() {
     if (!FS.find('received', '别打开我.jpg')) {
       FS.deliverFile('别打开我.jpg', {
-        image: 'assets/img/corridor.jpg', size: 288 * 1024,
+        image: 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/corridor.jpg', size: 288 * 1024,
         ctime: '1998-07-14 23:50', mtime: '1998-07-14 23:50',
         exif: { '拍摄日期': '1998-07-14 23:50', '相机型号': 'SONY DSC-T70', '尺寸': '640 × 480' }
       });
@@ -8592,7 +8592,7 @@ const FX = (() => {
   }
 
   function specialImage() {
-    Apps.viewImage('assets/img/netbar_water.jpg', '机箱渗水与水中人脸倒影.jpg', ['assets/img/netbar_water.jpg'], {
+    Apps.viewImage('https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/netbar_water.jpg', '机箱渗水与水中人脸倒影.jpg', ['https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/netbar_water.jpg'], {
       '拍摄日期': '2005-08-21 02:14', '相机型号': 'Nokia 6681', '尺寸': '1200 × 900', '备注': '周涛 摄于极速网吧'
     });
     Sound.play('drip', { gain: .5 });
@@ -8943,7 +8943,7 @@ const Story = (() => {
       if (S.day >= 4 && /照片|图片|水/.test(low) && !S.flags.daliuBlack) {
         S.flags.daliuBlack = true;
         lines('daliu', D.daliu.photo, 500);
-        schedule(() => QQ.sendImage('daliu', 'assets/img/black_water.jpg', '你发的照片.jpg'), 2600);
+        schedule(() => QQ.sendImage('daliu', 'https://cdn.jsdelivr.net/gh/EstimateFaster/baihe-town@f5718e716a22a8c7aaef6b703da27c000445fd9a/assets/img/black_water.jpg', '你发的照片.jpg'), 2600);
         save(); checkNight();
         return true;
       }
